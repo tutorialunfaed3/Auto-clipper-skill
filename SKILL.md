@@ -1,7 +1,9 @@
 ---
 name: auto_clipper
 description: Potong video YouTube jadi klip viral vertikal 9:16 dengan teks transkrip terbakar. Pengguna cukup mengirim tautan YouTube; skill mengunduh, mentranskrip per kata, memilih 3-5 momen viral, dan menyiapkan caption posting.
---- # Auto Clipper — Potong Video YouTube Jadi Klip Viral
+---
+
+# Auto Clipper — Potong Video YouTube Jadi Klip Viral
 
 Pengguna cukup mengirim tautan YouTube; skill ini mengunduh video, membuat
 transkrip, memilih momen yang berpotensi viral, memotongnya menjadi klip
