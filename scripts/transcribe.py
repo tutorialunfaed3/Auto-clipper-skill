@@ -9,7 +9,8 @@ import os
 import subprocess
 import sys
 
-VENV_BIN = os.path.expanduser("~/workspace/tools/clipper-venv/bin")
+import shutil
+YTDLP = shutil.which("yt-dlp") or os.path.expanduser("~/workspace/tools/clipper-venv/bin/yt-dlp")
 
 
 def run(cmd):
@@ -24,7 +25,7 @@ def main():
     audio = os.path.join(work, "audio.wav")
 
     if not os.path.exists(video):
-        run([os.path.join(VENV_BIN, "yt-dlp"),
+        run([YTDLP,
              "-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/b",
              "--merge-output-format", "mp4",
              "-o", video, url])
